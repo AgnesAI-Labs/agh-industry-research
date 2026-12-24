@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-industry-research",
+  "canonicalId": "npm:dsh-industry-research@0.3.44",
+  "sourceDigest": "sha256:0d9a24dd6164fc3625e4b74bbf70a5f8f8b92946f24285bba61098657429cc47",
+  "candidateDigest": "sha256:8e669fe75827ad7e4f23b3c3156f50354c351dbdd6184aaf67148db7ab906284"
+}
